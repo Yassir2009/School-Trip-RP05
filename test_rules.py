@@ -12,6 +12,7 @@ from rules import booking_status, can_book
 # can_book(booked_seats, days_before_trip)  ->  "booked", "waiting_list" or "closed"
 LIMIT_CASES = [
     (20, 10, "booked"),  # example: normal booking
+    (44, 5, "booked"),  # TC1
     # add TC1 and TC2 here, one per line
 ]
 
